@@ -15,7 +15,7 @@ Choose a service to inspect the scope and evidence requirements.
 
 ## Reference guides
 
-[Scoring](scoring-methodology.md) · [Findings](findings-classification.md) · [Evidence](evidence-framework.md) · [Networks](network-coverage.md) · [Research notes](research-notes.md)
+[Scoring](scoring-methodology.md) · [Findings](findings-classification.md) · [Evidence](evidence-framework.md) · [Networks](network-coverage.md) · [Outside standards](outside-standards.md) · [Research notes](research-notes.md)
 
 ## How reviews proceed
 
@@ -23,7 +23,9 @@ Choose a service to inspect the scope and evidence requirements.
 2.  Collect dated evidence and record missing information.
 3.  Review findings and distinguish coverage from severity.
 4.  Review the exact report version before publication.
-5.  Track corrections and monitoring where applicable.
+5.  Record fixes and retests for every finding.
+
+Vigil is an optional service with an order of its own. It is in no package, price, section or score, it is no condition for publishing, and publishing never starts it. Orders made under FS-1.0 keep the Vigil that was part of them. A report shows its real status and the time of the last completed reading. Vigil is not yet supported on Solana.
 
 Meynord Core supports research and draft preparation. The owner reviews the evidence and decides separately whether to approve and publish. The scope does not imply a manual security audit or live penetration testing.
 
@@ -35,7 +37,8 @@ Meynord Core supports research and draft preparation. The owner reviews the evid
 | PR-1.0 | Project rubric |
 | LA-1.0 | Launchpad standard |
 | TP-1.1 | Trading platform standard |
-| FS-1.0 | Twelve Full Service sections |
+| FS-1.1 | Twelve Full Service sections |
+| MSR-1.2 | When a score is final, evidence coverage and confidence |
 
 Read earlier reports against their recorded version. TP-1.1 adds the independent evidence rule to TP-1.0. Applying it retroactively would change the meaning of older results.
 
