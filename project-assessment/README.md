@@ -4,7 +4,7 @@
 
 One project and its primary token. Public records support six area ratings. A reviewer assigns each rating and the system calculates the weighted total. Individual function review is outside this scope.
 
-An applicable area without a score prevents a total. Closed or unavailable code is not grounds to mark Code Security inapplicable. The reviewer must reflect the limitation in a low score and explain it.
+An applicable area without a score prevents a final score. Closed or unavailable code is not grounds to mark Code Security inapplicable, and does not by itself establish a failure. Without the main code the report is Not Rated under [MSR-1.2](https://github.com/Meynord/security-standards/blob/main/MSR-1.2.md).
 
 ## Area weights and evidence
 
