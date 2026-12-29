@@ -1,10 +1,22 @@
 # Scoring methodology
 
+## When a score is final · MSR-1.2
+
+Security Score, Evidence Coverage and Assessment Confidence are three separate answers.
+
+| State | Meaning |
+| --- | --- |
+| Rated | Every minimum of the package is met. The score and its grade are final for this version. |
+| Provisional | The main evidence is there, but another minimum is not met. The figure rests on the areas that could be assessed and can still change. It has no grade and no place in a ranking. |
+| Not Rated | The main evidence is missing, or too few areas have a valid score. No figure is shown. |
+
+The minimum of each package and the full count are in [MSR-1.2](https://github.com/Meynord/security-standards/blob/main/MSR-1.2.md).
+
 ## Project ratings
 
-An applicable area without a score prevents a total. Closed or unavailable code is not grounds to mark Code Security inapplicable. The reviewer must reflect the limitation in a low score and explain it.
+A final score requires scores for every applicable area. Closed or unavailable code is not grounds to mark Code Security inapplicable, and does not by itself establish a failure. Without the main code the report is Not Rated under [MSR-1.2](https://github.com/Meynord/security-standards/blob/main/MSR-1.2.md).
 
-Both project packages use the weighted mean of applicable reviewer scores. A missing applicable score prevents a project total. Platform caps do not apply.
+Both project packages use the weighted mean of applicable reviewer scores. A missing applicable score prevents a final project score. For a provisional project score, at least half the applicable areas and half their weight must be assessed. Open Critical or Major findings cap the provisional score at 49 or 79 respectively under MSR-1.2.
 
 | Area | Weight |
 | --- | --- |
@@ -33,7 +45,7 @@ Assume four checks with weights 3, 3, 2 and 2. A Major on the third retains 0.5 
 
 AAA ≥ 93 · AA ≥ 87 · A ≥ 80 · BBB ≥ 70 · BB ≥ 60 · B ≥ 50 · C below 50.
 
-Not rated means insufficient evidence. It carries no numeric value.
+Not Rated means insufficient evidence and carries no figure. Provisional shows a figure without a grade and is not ranked. A score of 93 or more needs an evidence coverage of at least 95%.
 
 ## Independent evidence · TP-1.1
 
@@ -72,7 +84,8 @@ An open Critical caps this result at 49. An open Major in a measured component o
 | PR-1.0 | Project rubric |
 | LA-1.0 | Launchpad standard |
 | TP-1.1 | Trading platform standard |
-| FS-1.0 | Twelve Full Service sections |
+| FS-1.1 | Twelve Full Service sections |
+| MSR-1.2 | When a score is final, evidence coverage and confidence |
 
 Read earlier reports against their recorded version. TP-1.1 adds the independent evidence rule to TP-1.0. Applying it retroactively would change the meaning of older results.
 
